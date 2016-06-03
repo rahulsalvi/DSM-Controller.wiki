@@ -1,1 +1,3 @@
-Sidebar test
+# DSM-Controller
+## Installing
+## Reference
