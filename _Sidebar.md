@@ -1,5 +1,5 @@
 # DSM-Controller
-## Installing
+## Setup
  - [Building](https://github.com/rahulsalvi/DSM-Controller/wiki/Building)
 
 ## Reference
