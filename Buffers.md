@@ -2,7 +2,7 @@
 A buffer is a block of memory that will be tracked by a DSMServer. There are three types of Buffer: Local, Local Only, and Remote.
 
 ### Local buffers
-Local buffers can be modified by clients on the same machine as the server. Each client can register up to 64 local buffers. This does not mean that a client can only modify or read its 64 local buffers, but rather that it can only request that the server track up to 64 local buffers on its behalf. A local buffer is addressed by a unique string.
+Local buffers can be modified by clients on the same machine as the server. Each client can register up to 8 local buffers. This does not mean that a client can only modify or read its 8 local buffers, but rather that it can only request that the server track up to 8 local buffers on its behalf. A local buffer is addressed by a unique string.
 
 ### Local only buffers
 Local only buffers behave like local buffers, but they cannot be accessed by other DSMServers. Each client can register any number of local only buffers.
