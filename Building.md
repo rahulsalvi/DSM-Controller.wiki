@@ -13,4 +13,5 @@ sys.path.insert(0, '/path/to/library/file')
 Optionally, to build without logging enabled, run
 ```
 cmake -D DISABLE_LOGGING=ON ..
+```
 Note: The working branch has the most up-to-date version of the code, but is not necessarily actually working (go figure...). The master branch should always have valid code.
