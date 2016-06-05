@@ -1,5 +1,5 @@
 ## Starting an instance of a DSMServer
-Each running DSMServer on a single machine must have a unique server ID  from 0 to 15. To create a new DSMServer with ID X, run
+Each running DSMServer must have a unique server ID from 0 to 255. To create a new DSMServer with ID X, run
 ```
 > ./DSMServer X
 ```
