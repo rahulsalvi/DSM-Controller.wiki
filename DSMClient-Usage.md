@@ -1,5 +1,5 @@
 ## Creating a DSMClient
-Each Client that attaches to a DSMServer must have a unique client ID from 0 to 15.
+Each Client that attaches to a DSMServer must have a unique client ID from 0 to 255.
 ### In C++
 
 ### In Python
