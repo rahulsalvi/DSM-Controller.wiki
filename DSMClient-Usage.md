@@ -6,7 +6,12 @@ Each Client that attaches to a DSMServer must have a unique client ID from 0 to 
 To create a DSMClient with client ID Y and connect to the server with ID X
 ```python
 import pydsm
-client = pydsm.Client(X,Y)
+client = pydsm.Client(X,Y,True)
+```
+Note: This will remove all buffers that were registered under that client ID. To prevent this
+```python
+import pydsm
+client = pydsm.Client(X,Y,False)
 ```
 
 ## Registering buffers
