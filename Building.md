@@ -14,4 +14,8 @@ Optionally, to build without logging enabled, run
 ```
 cmake -D DISABLE_LOGGING=ON ..
 ```
+To build with only the most important logging info, run
+```
+cmake -D LOG_LEVEL_INFO=ON ..
+```
 Note: The working branch has the most up-to-date version of the code, but is not necessarily actually working (go figure...). The master branch should always have valid code.
